@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--ui-bg); color: var(--ui-text); }
+button, input, select { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+.preload *, .preload *::before, .preload *::after { transition: none !important; }
+
+/* Floating workspace: header and status bar are flat; everything between is rounded surfaces with a gap. */
+#app {
+  display: grid; overflow: clip; height: 100vh; --left-w: 280px; --right-w: 320px;
+  grid-template-columns: var(--rail-w) var(--left-w) auto minmax(0, 1fr) auto var(--right-w);
+  grid-template-rows: var(--header-h) minmax(0, 1fr) var(--status-h);
+  grid-template-areas:
+    "head head head head head head"
+    "rail left sl view sr right"
+    "stat stat stat stat stat stat";
+}
+#toolbar { grid-area: head; }
+#status { grid-area: stat; }
+#rail { grid-area: rail; margin: 0 0 var(--gap) var(--gap); }
+#left { grid-area: left; margin: 0 0 var(--gap) var(--gap); min-width: 0; }
+#split-left { grid-area: sl; }
+#viewport { grid-area: view; margin: 0 0 var(--gap); }
+#split-right { grid-area: sr; }
+#right { grid-area: right; margin: 0 var(--gap) var(--gap) 0; min-width: 0; }
+
+/* gutters double as drag handles. When a neighbour collapses its handle hides, so the margin supplies the gap. */
+#app[data-left="closed"] #viewport { margin-left: var(--gap); }
+#app[data-left="closed"] #left { margin-left: 0; }
+#app[data-right="closed"] #viewport { margin-right: var(--gap); }
+#app.resizing { cursor: col-resize; user-select: none; }
+#app.resizing #viewport { pointer-events: none; }
+
+.splitter { width: var(--split-w); cursor: col-resize; position: relative; margin-bottom: var(--gap); }
+.splitter::after { content: ""; position: absolute; left: 50%; top: 50%; width: 3px; height: 32px; transform: translate(-50%, -50%); border-radius: var(--r-full); background: transparent; transition: background var(--dur-hover) var(--ease-out), height var(--dur-hover) var(--ease-out); }
+.splitter:hover::after, .resizing .splitter::after { background: var(--ui-control-line); height: 56px; }
+.splitter:focus-visible { outline: none; }
+.splitter:focus-visible::after { background: var(--ui-focus); height: 56px; }
+
+@media (max-width: 1100px) { #app { --left-w: 244px; --right-w: 292px; } }
+/* toolbar: labels collapse to icons first (tooltips take over), then separators go, then the groups wrap */
+@media (max-width: 1180px) {
+  #toolbar .tb-label { display: none; }
+  #toolbar .btn:has(.tb-label) { width: var(--tb-ctl); padding: 0; }
+}
+@media (max-width: 480px) { #toolbar .tb-label-narrow { display: none; } }
+@media (max-width: 760px) {
+  #toolbar .tb-sep { display: none; }
+  #toolbar .tb-name { width: clamp(96px, 30vw, 200px); }
+}
+
+/* ---------- narrow screens: panels become overlay drawers ---------- */
+@media (max-width: 1023px) {
+  #app { grid-template-columns: var(--rail-w) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) var(--status-h); grid-template-areas: "head head" "rail view" "stat stat"; }
+  #toolbar { flex-wrap: wrap; row-gap: var(--s-2); padding-block: var(--s-2); }
+  #toolbar .tb-group.grow { display: none; }
+  #toolbar .tb-end { margin-left: auto; }
+  #split-left, #split-right { display: none; }
+  #left, #right { position: fixed; z-index: 30; top: calc(var(--toolbar-h, var(--header-h)) + var(--gap)); bottom: calc(var(--status-h) + var(--gap)); box-shadow: var(--elev-3); margin: 0; }
+  #left { left: calc(var(--rail-w) + var(--gap) * 2); width: min(var(--drawer-left-w, 280px), calc(100vw - var(--rail-w) - var(--gap) * 3)); }
+  #right { right: var(--gap); width: min(var(--drawer-right-w, 320px), calc(100vw - var(--gap) * 2)); }
+  #app[data-left="closed"] #viewport, #app[data-right="closed"] #viewport { margin-left: var(--gap); margin-right: var(--gap); }
+  #viewport { margin-left: var(--gap); margin-right: var(--gap); }
+  #rail { margin-left: var(--gap); }
+}
+@media (max-width: 640px) {
+  #app { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "view" "stat"; }
+  #toolbar { gap: var(--s-2); }
+  #app #rail { display: none; } /* #app prefix: components.css loads later and sets #rail display */
+  #left { left: var(--gap); width: calc(100vw - var(--gap) * 2); }
+}

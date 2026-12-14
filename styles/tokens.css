@@ -1,0 +1,40 @@
+/* Non-colour design tokens. One scale for everything: feature code must not hardcode spacing, radii, type or motion. */
+:root {
+  /* spacing */
+  --s-0: 2px; --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-12: 48px;
+
+  /* control heights (comfortable density) */
+  --h-compact: 32px; --h-standard: 36px; --h-primary: 40px;
+  --icon-btn: 32px;
+  --icon-sm: 14px; --icon: 18px; --icon-lg: 22px;
+  --pad-panel: 16px;
+
+  /* radii: nested surfaces step down so inner corners align with outer ones */
+  --r-badge: 6px; --r-icon-btn: 8px; --r-btn: 8px; --r-input: 8px; --r-select: 10px; --r-seg: 10px; --r-seg-inner: 8px;
+  --r-swatch: 8px; --r-swatch-sm: 6px; --r-card: 12px; --r-popover: 12px; --r-menu: 12px; --r-menu-item: 8px;
+  --r-float: 14px; --r-panel: 16px; --r-drawer: 16px; --r-dialog: 20px; --r-full: 999px;
+
+  /* layout */
+  --header-h: 64px; --status-h: 28px; --rail-w: 88px; --gap: 12px; --split-w: 12px;
+
+  /* type */
+  --fs-identity: 20px; --fs-major: 18px; --fs-panel: 15px; --fs-section: 13px; --fs-ui: 13px; --fs-label: 13px; --fs-support: 12px; --fs-value: 13px;
+  --lh-ui: 1.45;
+
+  /* motion */
+  --dur-instant: 90ms; --dur-hover: 140ms; --dur-std: 180ms; --dur-pop: 180ms; --dur-panel: 230ms;
+  --ease-out: cubic-bezier(.2, 0, 0, 1); --ease-inout: cubic-bezier(.4, 0, .2, 1);
+}
+
+/* compact density: same proportions, tighter vertical rhythm */
+:root[data-density="compact"] {
+  --h-compact: 28px; --h-standard: 32px; --h-primary: 36px; --icon-btn: 28px; --pad-panel: 12px; --gap: 8px; --split-w: 8px;
+}
+
+@media (pointer: coarse) {
+  :root, :root[data-density="compact"] { --h-compact: 44px; --h-standard: 44px; --h-primary: 48px; --icon-btn: 44px; --icon: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-instant: 0ms; --dur-hover: 0ms; --dur-std: 0ms; --dur-pop: 0ms; --dur-panel: 0ms; }
+  *, *::before, *::after { animation-duration: 0ms !important; transition-duration: 0ms !important; scroll-behavior: auto !important; }
+}

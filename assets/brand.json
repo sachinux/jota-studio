@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "wordmark": {
+    "file": "assets/logos/jota-wordmark.svg",
+    "viewBox": [0, 0, 780, 282],
+    "colour": "#C8F16A",
+    "allowedTransforms": ["position", "uniformScale"],
+    "rules": null,
+    "rulesNote": "Clear space, minimum size and background rules were not supplied. Nothing is enforced beyond position and uniform scale."
+  },
+  "fonts": { "display": "Sora", "body": "Outfit", "files": [] }
+}

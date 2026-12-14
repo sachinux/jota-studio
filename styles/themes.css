@@ -1,0 +1,67 @@
+/* Interface themes: warm neutral light, soft charcoal dark. Application colours only; never artwork colours.
+   Selectors use [data-theme] on any element so the showcase can render both themes side by side.
+   Every text and control pair is checked against WCAG AA by tests/ui/themes.test.js.
+
+   Deliberate deviations from the aesthetic brief (documented in docs/UI-PLAN.md):
+   - --ui-control-line is a 3:1 boundary for inputs, switches and slider tracks. The softer border tokens are for panels, cards, dividers.
+   - --ui-text-3 (tertiary) fails 4.5:1, so it is for decorative glyphs only (chevrons, quiet icons), never for text.
+   - --ui-text-2 fails on --ui-canvas in light, so secondary text is never placed directly on the canvas surface. */
+
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --ui-bg: #F5F5F2; --ui-panel: #FFFFFF; --ui-surface-2: #F0F1ED; --ui-canvas: #E7E9E4; --ui-elevated: #FFFFFF;
+  --ui-hover: #F2F3EF; --ui-active: #E9EBE5; --ui-selected: #E8EEE3;
+  --ui-text: #20231F; --ui-text-2: #666D64; --ui-text-3: #858C82; --ui-text-disabled: #A4ABA0;
+  --ui-border: #E2E5DF; --ui-border-strong: #CED4CA; --ui-divider: #EBEDE8; --ui-control-line: #858C82;
+  --ui-primary-bg: #182416; --ui-primary-text: #FFFFFF;
+  --ui-accent: #C8F16A; --ui-accent-text: #182416;
+  --ui-focus: #59774A;
+  --ui-lock: #5A41C0;
+  --ui-success: #2D6A3E; --ui-warning: #855A00; --ui-error: #B3261E; --ui-info: #2457A6;
+  --ui-mark: #182416;                    /* selection marker colour: forest on light */
+  --ui-on-mark: #C8F16A;                 /* glyph or knob drawn on top of a mark fill */
+  --ui-swatch-ring: rgba(20, 30, 20, .16);
+  --elev-1: 0 1px 2px rgba(20, 30, 20, .04);
+  --elev-2: 0 4px 12px rgba(20, 30, 20, .06), 0 1px 3px rgba(20, 30, 20, .04);
+  --elev-3: 0 16px 48px rgba(20, 30, 20, .12), 0 4px 12px rgba(20, 30, 20, .05);
+  --scrim: rgba(20, 30, 20, .32);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666D64' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ui-bg: #171917; --ui-panel: #202320; --ui-surface-2: #282C28; --ui-canvas: #2D312D; --ui-elevated: #303530;
+  --ui-hover: #353B35; --ui-active: #3D443C; --ui-selected: #394536;
+  --ui-text: #F2F4EF; --ui-text-2: #B0B8AE; --ui-text-3: #899287; --ui-text-disabled: #666E65;
+  --ui-border: #363C35; --ui-border-strong: #4B5548; --ui-divider: #2D332C; --ui-control-line: #707A6C;
+  --ui-primary-bg: #C8F16A; --ui-primary-text: #182416;
+  --ui-accent: #C8F16A; --ui-accent-text: #182416;
+  --ui-focus: #C8F16A;
+  --ui-lock: #B7A5F5;
+  --ui-success: #7ED08F; --ui-warning: #E8B84D; --ui-error: #FF8A7A; --ui-info: #8DB4F5;
+  --ui-mark: #C8F16A;
+  --ui-on-mark: #182416;
+  --ui-swatch-ring: rgba(255, 255, 255, .22);
+  --elev-1: 0 1px 2px rgba(0, 0, 0, .25);
+  --elev-2: 0 4px 14px rgba(0, 0, 0, .35), 0 1px 3px rgba(0, 0, 0, .25);
+  --elev-3: 0 16px 48px rgba(0, 0, 0, .5), 0 4px 12px rgba(0, 0, 0, .3);
+  --scrim: rgba(0, 0, 0, .55);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B0B8AE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+/* first paint, before JS resolves the theme */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --ui-bg: #171917; --ui-panel: #202320; --ui-surface-2: #282C28; --ui-canvas: #2D312D; --ui-elevated: #303530;
+    --ui-hover: #353B35; --ui-active: #3D443C; --ui-selected: #394536;
+    --ui-text: #F2F4EF; --ui-text-2: #B0B8AE; --ui-text-3: #899287; --ui-text-disabled: #666E65;
+    --ui-border: #363C35; --ui-border-strong: #4B5548; --ui-divider: #2D332C; --ui-control-line: #707A6C;
+    --ui-primary-bg: #C8F16A; --ui-primary-text: #182416; --ui-focus: #C8F16A; --ui-mark: #C8F16A; --ui-on-mark: #182416; --ui-swatch-ring: rgba(255, 255, 255, .22);
+  }
+}
+
+/* the canvas surround is its own preference, independent of the interface theme */
+:root { --canvas-surface: var(--ui-canvas); }
+:root[data-canvas="light"] { --canvas-surface: #E7E9E4; }
+:root[data-canvas="dark"] { --canvas-surface: #2D312D; }

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOTA Visual Studio</title>
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/themes.css">
+<link rel="stylesheet" href="styles/typography.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/components.css">
+<script>
+  /* Apply saved appearance before first paint so the theme never flashes. Same validation rules as preferences.js. */
+  (function () {
+    var r = document.documentElement;
+    try {
+      var p = JSON.parse(localStorage.getItem('jota.prefs') || '{}');
+      r.dataset.theme = p.theme === 'light' || p.theme === 'dark' ? p.theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      if (p.canvasSurface === 'light' || p.canvasSurface === 'dark') r.dataset.canvas = p.canvasSurface;
+      if (p.density === 'compact') r.dataset.density = 'compact';
+    } catch (e) { /* storage unavailable: CSS falls back to the system theme */ }
+    r.classList.add('preload');
+  })();
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="toolbar">
+    <div class="tb-group tb-start">
+      <img class="brand" src="assets/logos/jota-wordmark.svg" alt="JOTA">
+      <span class="tb-sep" aria-hidden="true"></span>
+      <div class="tb-project">
+        <div class="tb-title">
+          <input id="project-name" class="tb-name" type="text" maxlength="120" aria-label="Project name" spellcheck="false">
+          <span id="artboard-readout" class="tb-dims tnum" aria-label="Artboard size"></span>
+        </div>
+        <button id="btn-project" class="btn ghost icon-only" type="button" aria-label="Project menu" data-tip="Project"><span data-icon="chevron-down" data-size="18"></span></button>
+      </div>
+    </div>
+    <span class="tb-sep" aria-hidden="true"></span>
+    <div class="tb-group" role="group" aria-label="History">
+      <button id="btn-undo" class="btn ghost icon-only" type="button" aria-label="Undo" data-tip="Undo"><span data-icon="undo-2" data-size="18"></span></button>
+      <button id="btn-redo" class="btn ghost icon-only" type="button" aria-label="Redo" data-tip="Redo"><span data-icon="redo-2" data-size="18"></span></button>
+    </div>
+    <span class="tb-sep" aria-hidden="true"></span>
+    <div class="tb-group" role="group" aria-label="Design actions">
+      <button id="btn-remix" class="btn" type="button" aria-label="Remix" data-tip="Remix"><span data-icon="dices" data-size="18"></span><span class="tb-label">Remix</span></button>
+      <button id="btn-reset" class="btn ghost" type="button" aria-label="Reset everything" data-tip="Reset everything"><span data-icon="rotate-ccw" data-size="18"></span><span class="tb-label">Reset</span></button>
+    </div>
+    <div class="tb-group grow"></div>
+    <div class="tb-group">
+      <button id="btn-export" class="btn primary" type="button" aria-label="Export" data-tip="Export"><span data-icon="download" data-size="18"></span><span class="tb-label-narrow">Export</span><span data-icon="chevron-down" data-size="18"></span></button>
+      <input id="file-json" type="file" accept="application/json,.json" hidden>
+    </div>
+    <span class="tb-sep" aria-hidden="true"></span>
+    <div class="tb-group tb-end" role="group" aria-label="Workspace">
+      <button id="btn-settings" class="btn ghost icon-only" type="button" aria-label="Settings" data-tip="Settings"><span data-icon="settings" data-size="18"></span></button>
+      <button id="btn-theme" class="btn ghost icon-only" type="button" aria-label="Theme: system" data-tip="Theme"><span data-icon="monitor" data-size="18"></span></button>
+      <button class="btn ghost icon-only toggle" type="button" data-toggle="left" aria-label="Toggle left panel" aria-pressed="true" data-tip="Left panel"><span data-icon="panel-left" data-size="18"></span></button>
+      <button class="btn ghost icon-only toggle" type="button" data-toggle="right" aria-label="Toggle inspector" aria-pressed="true" data-tip="Inspector"><span data-icon="panel-right" data-size="18"></span></button>
+    </div>
+  </header>
+
+  <nav id="rail" aria-label="Library navigation">
+    <button class="rail-btn" type="button" data-rail="engines" aria-pressed="true"><span data-icon="shapes" data-size="20"></span><span>Engines</span></button>
+    <button class="rail-btn" type="button" data-rail="library" aria-pressed="false"><span data-icon="library" data-size="20"></span><span>Library</span></button>
+  </nav>
+
+  <aside id="left" aria-label="Discovery">
+    <div id="pane-engines" class="pane">
+      <section>
+        <h2>Engines</h2>
+        <div id="engine-list"></div>
+      </section>
+    </div>
+    <div id="pane-library" class="pane" hidden>
+      <section>
+        <h2>Saved configurations</h2>
+        <div class="row">
+          <input id="saved-name" class="text" type="text" maxlength="60" aria-label="Configuration name">
+          <button id="btn-saved-add" class="btn" type="button">Save</button>
+        </div>
+        <ul id="saved-list" class="list"></ul>
+      </section>
+    </div>
+  </aside>
+
+  <div id="split-left" class="splitter" aria-label="Resize left panel"></div>
+
+  <main id="viewport" aria-label="Canvas">
+    <div id="stage"><div id="art"></div><div id="compare" hidden></div><div id="overlay"></div></div>
+    <div id="notice" role="status" hidden></div>
+    <div id="canvas-controls" role="toolbar" aria-label="Canvas view" data-no-pan>
+      <button id="btn-grid" class="btn toggle" type="button" aria-pressed="false">Grid</button>
+      <button id="btn-guides" class="btn toggle" type="button" aria-pressed="true">Guides</button>
+      <button id="btn-surface" class="btn" type="button">Canvas: Auto</button>
+      <button id="btn-fit" class="btn" type="button">Fit</button>
+      <button id="btn-100" class="btn" type="button">100%</button>
+      <button id="btn-full" class="btn" type="button" aria-label="Full screen">Full</button>
+    </div>
+  </main>
+
+  <div id="split-right" class="splitter" aria-label="Resize inspector"></div>
+
+  <aside id="right" aria-label="Inspector">
+    <div id="panel"></div>
+  </aside>
+
+  <footer id="status">
+    <span id="st-nodes" class="tnum"></span>
+    <span id="st-time" class="tnum"></span>
+    <span id="st-size" class="tnum"></span>
+    <span id="st-warn" class="warn"></span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

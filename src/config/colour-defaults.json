@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "algorithmVersion": 1,
+  "defaultPaletteId": "signature",
+  "defaultProportions": [
+    600,
+    300,
+    100
+  ],
+  "defaultDistribution": "weighted",
+  "gamut": {
+    "jnd": 0.02,
+    "epsilon": 0.0001
+  },
+  "contrast": {
+    "textAA": 4.5,
+    "textAAA": 7,
+    "largeAA": 3,
+    "largeAAA": 4.5,
+    "graphics": 3
+  },
+  "print": {
+    "chromaWarn": 0.2,
+    "lightWarn": 0.95
+  },
+  "coverage": {
+    "probeLongSide": 1024,
+    "probeMaxLongSide": 2048
+  }
+}

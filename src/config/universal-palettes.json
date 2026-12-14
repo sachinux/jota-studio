@@ -1,0 +1,882 @@
+{
+ "schemaVersion": 1,
+ "note": "Universal palettes 11 to 50 as specified; 51 to 60 are drafted extras awaiting review.",
+ "palettes": [
+  {
+   "id": "desert-clay",
+   "name": "Desert Clay",
+   "number": 11,
+   "collection": "earthy",
+   "tags": [
+    "earthy",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#633D2E",
+    "#BF795A",
+    "#D9B99B",
+    "#F2E5D5"
+   ]
+  },
+  {
+   "id": "olive-grove",
+   "name": "Olive Grove",
+   "number": 12,
+   "collection": "earthy",
+   "tags": [
+    "earthy"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#343E28",
+    "#808B51",
+    "#BAC49A",
+    "#E8E5D5"
+   ]
+  },
+  {
+   "id": "sand-dune",
+   "name": "Sand Dune",
+   "number": 13,
+   "collection": "earthy",
+   "tags": [
+    "earthy",
+    "warm",
+    "neutral"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#80644B",
+    "#C3A47B",
+    "#E2CDA8",
+    "#FAF0DD"
+   ]
+  },
+  {
+   "id": "forest-floor",
+   "name": "Forest Floor",
+   "number": 14,
+   "collection": "earthy",
+   "tags": [
+    "earthy"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#25382B",
+    "#53734D",
+    "#A4AD83",
+    "#D6C5A3"
+   ]
+  },
+  {
+   "id": "burnt-earth",
+   "name": "Burnt Earth",
+   "number": 15,
+   "collection": "earthy",
+   "tags": [
+    "earthy",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#492C24",
+    "#A34F35",
+    "#D99D61",
+    "#F0D9B5"
+   ]
+  },
+  {
+   "id": "lavender-milk",
+   "name": "Lavender Milk",
+   "number": 16,
+   "collection": "pastel",
+   "tags": [
+    "pastel",
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#75658F",
+    "#B8A5D6",
+    "#E0CFEF",
+    "#FAF4F0"
+   ]
+  },
+  {
+   "id": "peach-bloom",
+   "name": "Peach Bloom",
+   "number": 17,
+   "collection": "pastel",
+   "tags": [
+    "pastel",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#A76D70",
+    "#F4B5A5",
+    "#F9D8C2",
+    "#FFF4E6"
+   ]
+  },
+  {
+   "id": "powder-blue",
+   "name": "Powder Blue",
+   "number": 18,
+   "collection": "pastel",
+   "tags": [
+    "pastel",
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#48698C",
+    "#9DBFE2",
+    "#CDDFF0",
+    "#F2F5F9"
+   ]
+  },
+  {
+   "id": "pistachio-cream",
+   "name": "Pistachio Cream",
+   "number": 19,
+   "collection": "pastel",
+   "tags": [
+    "pastel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#71845B",
+    "#B9CC92",
+    "#E0E8B9",
+    "#FAF5E4"
+   ]
+  },
+  {
+   "id": "pastel-confetti",
+   "name": "Pastel Confetti",
+   "number": 20,
+   "collection": "pastel",
+   "tags": [
+    "pastel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#B8C9E5",
+    "#E9BDD0",
+    "#DCE7B5",
+    "#F5ECDD"
+   ]
+  },
+  {
+   "id": "electric-pop",
+   "name": "Electric Pop",
+   "number": 21,
+   "collection": "vibrant",
+   "tags": [
+    "vibrant"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#202020",
+    "#EFFF45",
+    "#FF4F91",
+    "#7557FF"
+   ]
+  },
+  {
+   "id": "cobalt-punch",
+   "name": "Cobalt Punch",
+   "number": 22,
+   "collection": "vibrant",
+   "tags": [
+    "vibrant"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#1738B5",
+    "#F4D738",
+    "#F7F4E9",
+    "#161A28"
+   ]
+  },
+  {
+   "id": "tangerine",
+   "name": "Tangerine",
+   "number": 23,
+   "collection": "vibrant",
+   "tags": [
+    "vibrant",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#391B13",
+    "#FF7138",
+    "#FFCF56",
+    "#FFF1D5"
+   ]
+  },
+  {
+   "id": "acid-studio",
+   "name": "Acid Studio",
+   "number": 24,
+   "collection": "vibrant",
+   "tags": [
+    "vibrant",
+    "contemporary"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#252525",
+    "#CFFF04",
+    "#B05CFF",
+    "#F5F5F5"
+   ]
+  },
+  {
+   "id": "primary-play",
+   "name": "Primary Play",
+   "number": 25,
+   "collection": "vibrant",
+   "tags": [
+    "vibrant",
+    "retro"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#E53935",
+    "#F5C842",
+    "#2954D1",
+    "#F6F4EA"
+   ]
+  },
+  {
+   "id": "urban-lilac",
+   "name": "Urban Lilac",
+   "number": 26,
+   "collection": "contemporary",
+   "tags": [
+    "contemporary"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#24222B",
+    "#AA92D8",
+    "#D9D7E1",
+    "#F7F7F2"
+   ]
+  },
+  {
+   "id": "digital-olive",
+   "name": "Digital Olive",
+   "number": 27,
+   "collection": "contemporary",
+   "tags": [
+    "contemporary"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#252B24",
+    "#ADB968",
+    "#E1E7D4",
+    "#B7A0D1"
+   ]
+  },
+  {
+   "id": "modern-editorial",
+   "name": "Modern Editorial",
+   "number": 28,
+   "collection": "contemporary",
+   "tags": [
+    "contemporary",
+    "neutral"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#222222",
+    "#D7CBB7",
+    "#A84636",
+    "#F6F3EC"
+   ]
+  },
+  {
+   "id": "nordic-modern",
+   "name": "Nordic Modern",
+   "number": 29,
+   "collection": "contemporary",
+   "tags": [
+    "contemporary",
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#293C43",
+    "#72989F",
+    "#E4BCA3",
+    "#F1F1E9"
+   ]
+  },
+  {
+   "id": "studio-contrast",
+   "name": "Studio Contrast",
+   "number": 30,
+   "collection": "contemporary",
+   "tags": [
+    "contemporary"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#171717",
+    "#F0EBDC",
+    "#E75D50",
+    "#5376BD"
+   ]
+  },
+  {
+   "id": "seventies",
+   "name": "Seventies",
+   "number": 31,
+   "collection": "retro",
+   "tags": [
+    "retro",
+    "warm",
+    "earthy"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#65452C",
+    "#D88939",
+    "#B4A24D",
+    "#F3DEB3"
+   ]
+  },
+  {
+   "id": "retro-diner",
+   "name": "Retro Diner",
+   "number": 32,
+   "collection": "retro",
+   "tags": [
+    "retro"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#AD3C45",
+    "#77B9B2",
+    "#F4D2A8",
+    "#FFF5E6"
+   ]
+  },
+  {
+   "id": "vintage-sports",
+   "name": "Vintage Sports",
+   "number": 33,
+   "collection": "retro",
+   "tags": [
+    "retro"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#223E56",
+    "#D76A42",
+    "#C6AD63",
+    "#EFE4CB"
+   ]
+  },
+  {
+   "id": "old-cinema",
+   "name": "Old Cinema",
+   "number": 34,
+   "collection": "retro",
+   "tags": [
+    "retro"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#502C38",
+    "#C59054",
+    "#62847A",
+    "#E8DCC1"
+   ]
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis",
+   "number": 35,
+   "collection": "retro",
+   "tags": [
+    "retro",
+    "vibrant"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#E97891",
+    "#7256B3",
+    "#F1CD55",
+    "#52B5AD"
+   ]
+  },
+  {
+   "id": "ocean-depth",
+   "name": "Ocean Depth",
+   "number": 36,
+   "collection": "cool",
+   "tags": [
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#173B57",
+    "#397C91",
+    "#A8DCC5",
+    "#EFF6F2"
+   ]
+  },
+  {
+   "id": "arctic",
+   "name": "Arctic",
+   "number": 37,
+   "collection": "cool",
+   "tags": [
+    "cool",
+    "pastel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#293D59",
+    "#8AB9D6",
+    "#D1E8F0",
+    "#F7FCFF"
+   ]
+  },
+  {
+   "id": "coastal",
+   "name": "Coastal",
+   "number": 38,
+   "collection": "cool",
+   "tags": [
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#255C68",
+    "#73B7B7",
+    "#D5DCC1",
+    "#F6F0DF"
+   ]
+  },
+  {
+   "id": "midnight-blue",
+   "name": "Midnight Blue",
+   "number": 39,
+   "collection": "cool",
+   "tags": [
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#152238",
+    "#4066A3",
+    "#8CAAD7",
+    "#E4EAF5"
+   ]
+  },
+  {
+   "id": "cool-mint",
+   "name": "Cool Mint",
+   "number": 40,
+   "collection": "cool",
+   "tags": [
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#20483E",
+    "#56A78F",
+    "#B4E3D2",
+    "#F0F9F5"
+   ]
+  },
+  {
+   "id": "emerald-gold",
+   "name": "Emerald Gold",
+   "number": 41,
+   "collection": "jewel",
+   "tags": [
+    "jewel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#123E32",
+    "#287C59",
+    "#C9A45D",
+    "#F0E6D2"
+   ]
+  },
+  {
+   "id": "royal-amethyst",
+   "name": "Royal Amethyst",
+   "number": 42,
+   "collection": "jewel",
+   "tags": [
+    "jewel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#30203F",
+    "#754D9A",
+    "#C5AEDB",
+    "#E9DFCC"
+   ]
+  },
+  {
+   "id": "ruby-velvet",
+   "name": "Ruby Velvet",
+   "number": 43,
+   "collection": "jewel",
+   "tags": [
+    "jewel",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#491C2B",
+    "#A63D55",
+    "#D8A36C",
+    "#F5E6D8"
+   ]
+  },
+  {
+   "id": "sapphire",
+   "name": "Sapphire",
+   "number": 44,
+   "collection": "jewel",
+   "tags": [
+    "jewel",
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#172A49",
+    "#345C96",
+    "#C7A76B",
+    "#E7EAF1"
+   ]
+  },
+  {
+   "id": "imperial-jade",
+   "name": "Imperial Jade",
+   "number": 45,
+   "collection": "jewel",
+   "tags": [
+    "jewel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#173C37",
+    "#438D7D",
+    "#B1C5A2",
+    "#EAD7AA"
+   ]
+  },
+  {
+   "id": "pure-monochrome",
+   "name": "Pure Monochrome",
+   "number": 46,
+   "collection": "neutral",
+   "tags": [
+    "monochromatic",
+    "neutral"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#111111",
+    "#555555",
+    "#AAAAAA",
+    "#FFFFFF"
+   ]
+  },
+  {
+   "id": "warm-minimal",
+   "name": "Warm Minimal",
+   "number": 47,
+   "collection": "neutral",
+   "tags": [
+    "neutral",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#332F2B",
+    "#8B8175",
+    "#C6BDAF",
+    "#F5F1EA"
+   ]
+  },
+  {
+   "id": "stone",
+   "name": "Stone",
+   "number": 48,
+   "collection": "neutral",
+   "tags": [
+    "neutral"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#3C403E",
+    "#797F7A",
+    "#B8BDB5",
+    "#EDEFE9"
+   ]
+  },
+  {
+   "id": "ink-paper",
+   "name": "Ink & Paper",
+   "number": 49,
+   "collection": "neutral",
+   "tags": [
+    "neutral",
+    "monochromatic"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#151515",
+    "#454545",
+    "#D6CFC0",
+    "#F8F5EB"
+   ]
+  },
+  {
+   "id": "soft-charcoal",
+   "name": "Soft Charcoal",
+   "number": 50,
+   "collection": "neutral",
+   "tags": [
+    "neutral",
+    "monochromatic"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#212121",
+    "#606060",
+    "#B6B3AD",
+    "#F2F0EB"
+   ]
+  },
+  {
+   "id": "moss-clay",
+   "name": "Moss & Clay",
+   "number": 51,
+   "collection": "earthy",
+   "tags": [
+    "earthy"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#2F3A2B",
+    "#7A8F4E",
+    "#C98B5B",
+    "#EFE6D2"
+   ]
+  },
+  {
+   "id": "sorbet",
+   "name": "Sorbet",
+   "number": 52,
+   "collection": "pastel",
+   "tags": [
+    "pastel",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#8E6B8A",
+    "#F2A7B8",
+    "#F6D6A8",
+    "#FDF6EC"
+   ]
+  },
+  {
+   "id": "neon-garden",
+   "name": "Neon Garden",
+   "number": 53,
+   "collection": "vibrant",
+   "tags": [
+    "vibrant",
+    "contemporary"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#14201A",
+    "#3DFFA2",
+    "#FF5BD1",
+    "#F4F4EE"
+   ]
+  },
+  {
+   "id": "quiet-coral",
+   "name": "Quiet Coral",
+   "number": 54,
+   "collection": "contemporary",
+   "tags": [
+    "contemporary",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#2B2A33",
+    "#E8836B",
+    "#BFC6D9",
+    "#F7F3EE"
+   ]
+  },
+  {
+   "id": "atomic-age",
+   "name": "Atomic Age",
+   "number": 55,
+   "collection": "retro",
+   "tags": [
+    "retro",
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#1F4E5F",
+    "#E86A33",
+    "#F2B84B",
+    "#F6EBD3"
+   ]
+  },
+  {
+   "id": "deep-fjord",
+   "name": "Deep Fjord",
+   "number": 56,
+   "collection": "cool",
+   "tags": [
+    "cool"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#1B2A3A",
+    "#4F7C8A",
+    "#A9C4C9",
+    "#EEF2EE"
+   ]
+  },
+  {
+   "id": "topaz-night",
+   "name": "Topaz Night",
+   "number": 57,
+   "collection": "jewel",
+   "tags": [
+    "jewel"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#1E1B2E",
+    "#C98A1B",
+    "#7B5EA7",
+    "#F1E7D0"
+   ]
+  },
+  {
+   "id": "marigold-hearth",
+   "name": "Marigold Hearth",
+   "number": 58,
+   "collection": "earthy",
+   "tags": [
+    "warm"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#4A2511",
+    "#E0902B",
+    "#F2C879",
+    "#FFF3DC"
+   ]
+  },
+  {
+   "id": "forest-monochrome",
+   "name": "Forest Monochrome",
+   "number": 59,
+   "collection": "neutral",
+   "tags": [
+    "monochromatic"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#0F1D14",
+    "#2F5D3E",
+    "#8DB89A",
+    "#E6F1E8"
+   ]
+  },
+  {
+   "id": "violet-monochrome",
+   "name": "Violet Monochrome",
+   "number": 60,
+   "collection": "neutral",
+   "tags": [
+    "monochromatic"
+   ],
+   "status": "proposed",
+   "locked": false,
+   "colours": [
+    "#1E1633",
+    "#5B3FA0",
+    "#A692DB",
+    "#EEE8F8"
+   ]
+  }
+ ]
+}

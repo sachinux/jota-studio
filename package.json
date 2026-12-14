@@ -1,0 +1,12 @@
+{
+  "name": "jota-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "JOTA Visual Studio: parametric SVG design instrument. No runtime dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:full": "FULL=1 node --test \"tests/**/*.test.js\"",
+    "serve": "python3 scripts/dev-server.py 8080"
+  }
+}

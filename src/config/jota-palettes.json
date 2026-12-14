@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "masters": {
+    "deepForest": {
+      "name": "Deep Forest",
+      "hex": "#182416"
+    },
+    "kineticLime": {
+      "name": "Kinetic Lime",
+      "hex": "#C8F16A"
+    },
+    "softLilac": {
+      "name": "Soft Lilac",
+      "hex": "#9B83E8"
+    }
+  },
+  "shared": {
+    "warmWhite": {
+      "name": "Warm White",
+      "hex": "#F5F2E9"
+    },
+    "carbon": {
+      "name": "Carbon",
+      "hex": "#171717"
+    }
+  },
+  "palettes": [
+    {
+      "id": "signature",
+      "name": "JOTA Signature",
+      "number": 1,
+      "status": "master",
+      "locked": true,
+      "brief": "Core JOTA visual identity.",
+      "colours": [
+        {
+          "ref": "masters.deepForest"
+        },
+        {
+          "ref": "masters.kineticLime"
+        },
+        {
+          "ref": "masters.softLilac"
+        },
+        {
+          "ref": "shared.warmWhite"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "contemporary",
+        "vibrant"
+      ]
+    },
+    {
+      "id": "earth-roots",
+      "name": "Earth & Roots",
+      "number": 2,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Traditional origins, agricultural heritage and earthy communication.",
+      "colours": [
+        {
+          "name": "Dark Earth",
+          "hex": "#352B21"
+        },
+        {
+          "name": "Harvest Gold",
+          "hex": "#D7A84F"
+        },
+        {
+          "name": "Sandstone",
+          "hex": "#DCC9A5"
+        },
+        {
+          "name": "Olive",
+          "hex": "#777F46"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "earthy",
+        "warm"
+      ]
+    },
+    {
+      "id": "kinetic",
+      "name": "Kinetic",
+      "number": 3,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Movement, activity and expressive communication.",
+      "colours": [
+        {
+          "ref": "masters.deepForest"
+        },
+        {
+          "name": "Electric Lime",
+          "hex": "#DDFB76"
+        },
+        {
+          "name": "Burnt Orange",
+          "hex": "#F47C48"
+        },
+        {
+          "ref": "shared.warmWhite"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "vibrant",
+        "warm"
+      ]
+    },
+    {
+      "id": "botanical",
+      "name": "Botanical",
+      "number": 4,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Natural ingredients and agricultural identity.",
+      "colours": [
+        {
+          "name": "Pine Green",
+          "hex": "#234D38"
+        },
+        {
+          "name": "Sage",
+          "hex": "#A6B99A"
+        },
+        {
+          "name": "Pistachio",
+          "hex": "#D4E5A4"
+        },
+        {
+          "name": "Cream",
+          "hex": "#F4EFDF"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "earthy"
+      ]
+    },
+    {
+      "id": "contemporary",
+      "name": "Contemporary",
+      "number": 5,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Modern digital campaigns and expressive graphics.",
+      "colours": [
+        {
+          "name": "Deep Violet",
+          "hex": "#30264B"
+        },
+        {
+          "ref": "masters.softLilac"
+        },
+        {
+          "ref": "masters.kineticLime"
+        },
+        {
+          "name": "Lavender Mist",
+          "hex": "#E8E1F5"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "contemporary",
+        "vibrant"
+      ]
+    },
+    {
+      "id": "warm-nourishing",
+      "name": "Warm & Nourishing",
+      "number": 6,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Jaggery, biscuits and dry-fruit product communication.",
+      "colours": [
+        {
+          "name": "Espresso",
+          "hex": "#422D23"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#BC6345"
+        },
+        {
+          "name": "Caramel",
+          "hex": "#CF985B"
+        },
+        {
+          "name": "Oat Cream",
+          "hex": "#F3E5CC"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "warm",
+        "earthy"
+      ]
+    },
+    {
+      "id": "refresh",
+      "name": "Refresh",
+      "number": 7,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Refreshment and lighter visual communication.",
+      "colours": [
+        {
+          "name": "Deep Teal",
+          "hex": "#164C4A"
+        },
+        {
+          "name": "Mint",
+          "hex": "#A8DCC5"
+        },
+        {
+          "ref": "masters.kineticLime"
+        },
+        {
+          "name": "Ice White",
+          "hex": "#EFF6F2"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "cool"
+      ]
+    },
+    {
+      "id": "bold-contrast",
+      "name": "Bold Contrast",
+      "number": 8,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Exhibition graphics, posters, signage and high-impact communication.",
+      "colours": [
+        {
+          "ref": "shared.carbon"
+        },
+        {
+          "ref": "masters.kineticLime"
+        },
+        {
+          "name": "Coral",
+          "hex": "#F16D60"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#FAF7EE"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "vibrant",
+        "contemporary"
+      ]
+    },
+    {
+      "id": "heritage-print",
+      "name": "Heritage Print",
+      "number": 9,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Traditional print-inspired colour combinations.",
+      "colours": [
+        {
+          "name": "Oxblood",
+          "hex": "#702E32"
+        },
+        {
+          "name": "Mustard",
+          "hex": "#D6AD42"
+        },
+        {
+          "ref": "masters.deepForest"
+        },
+        {
+          "name": "Parchment",
+          "hex": "#EDE3CB"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "retro",
+        "warm"
+      ]
+    },
+    {
+      "id": "monochromatic",
+      "name": "JOTA Monochrome",
+      "number": 10,
+      "status": "proposed",
+      "locked": false,
+      "brief": "Minimal, premium and economical printing applications.",
+      "colours": [
+        {
+          "ref": "shared.carbon"
+        },
+        {
+          "name": "Graphite",
+          "hex": "#525252"
+        },
+        {
+          "name": "Stone",
+          "hex": "#B8B6AD"
+        },
+        {
+          "ref": "shared.warmWhite"
+        }
+      ],
+      "collection": "jota",
+      "tags": [
+        "monochromatic",
+        "neutral"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "jota",
+      "name": "JOTA Collection"
+    },
+    {
+      "id": "earthy",
+      "name": "Earthy & Natural"
+    },
+    {
+      "id": "pastel",
+      "name": "Soft & Pastel"
+    },
+    {
+      "id": "vibrant",
+      "name": "Bold & Vibrant"
+    },
+    {
+      "id": "contemporary",
+      "name": "Modern & Contemporary"
+    },
+    {
+      "id": "retro",
+      "name": "Retro & Vintage"
+    },
+    {
+      "id": "cool",
+      "name": "Cool & Refreshing"
+    },
+    {
+      "id": "jewel",
+      "name": "Premium & Jewel"
+    },
+    {
+      "id": "neutral",
+      "name": "Minimal & Neutral"
+    }
+  ],
+  "tags": [
+    {
+      "id": "earthy",
+      "name": "Earthy"
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel"
+    },
+    {
+      "id": "vibrant",
+      "name": "Vibrant"
+    },
+    {
+      "id": "neutral",
+      "name": "Neutral"
+    },
+    {
+      "id": "retro",
+      "name": "Retro"
+    },
+    {
+      "id": "contemporary",
+      "name": "Contemporary"
+    },
+    {
+      "id": "warm",
+      "name": "Warm"
+    },
+    {
+      "id": "cool",
+      "name": "Cool"
+    },
+    {
+      "id": "jewel",
+      "name": "Jewel"
+    },
+    {
+      "id": "monochromatic",
+      "name": "Monochromatic"
+    }
+  ]
+}
